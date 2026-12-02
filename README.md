@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/GiorgiTarsaidze/herdr-profiles/assets/logo.svg" alt="herdr-profiles logo" width="96">
+
 # herdr-profiles
 
 Chrome-style profiles for [Herdr](https://herdr.dev).<br>
